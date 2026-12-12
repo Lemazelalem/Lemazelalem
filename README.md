@@ -24,8 +24,6 @@ Development-stage project. End-to-end safety evaluation and security verificatio
 ## Other projects
 
 - **[Hahushop](https://hahushop.vercel.app)** — Mobile and desktop marketplace with Stripe payments, Supabase authentication, seller dashboards, and order management.
-- **[Aither Baseline](https://github.com/Lemazelalem/aither-baseline)** — Early AI safety evaluation prototype for emotional analysis and risk scoring.
-- Additional applications and automations developed in collaboration with engineers.
 
 ## Technical toolkit
 
