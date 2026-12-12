@@ -1,28 +1,48 @@
-# Hey, I'm Lema 👋
+# Hi, I'm Lema Birhane
 
-Full-Stack Product Engineer building AI-native products. I work fast, own the full stack, and ship without needing a spec.
+**AI Safety · Trust & Safety · Security Risk Analysis · AI-Native Product Development**
 
-Currently building:
-- **[Hahushop](https://hahushop.vercel.app)** — [Mobile + Desktop] a multi-sided marketplace with Stripe payments, Supabase auth, seller dashboards, and order management
-- **Aither** — Building an AI health diagnostics platform for emotional analysis and risk assessment
-- Built other apps and automations with company based engineers
+I build AI-native products with a focus on child safety, online harm detection, risk assessment, and responsible AI. My approach combines security research, human rights investigations, data analysis, and full-stack product development.
 
-**Stack I work with:** Next.js · TypeScript · React · Supabase · PostgreSQL · Stripe · Python · Tailwind CSS
+## Featured project
 
-**How I build:** I code, AI-native workflows with Cursor, Claude Code, and GitHub Copilot as daily tools 
+### Elozi — AI Safety for Modern Families
 
+A child AI safety application designed to monitor supported chatbot interactions, identify harmful content and behavioral risk signals, classify incidents by severity, and support parental intervention through alerts, family controls, and safety reporting.
 
-**Background**
+- Risk detection for grooming, cyberbullying, emotional manipulation, and self-harm signals
+- AI conversation assessment, parental dashboards, usage controls, and reporting
+- Full-stack architecture and cloud deployment
+- Authentication and family-level access-control hardening in development
 
-- BSc Economics :- brings product and business thinking into how I build (pricing systems, marketplace dynamics, financial workflows)
+**Technology:** Python · FastAPI · Next.js · TypeScript · React · Firebase · Railway · Vercel
 
-- Proficient in ArcGIS :- spatial data analysis and geographic visualization
+**[Explore Elozi](https://elozi-web.vercel.app/) · [Technical portfolio](https://github.com/Lemazelalem/elozi-ai-safety)**
 
-- Data analyst proficient in Power BI, Tableau, and Excel — experienced turning raw data into dashboards and business insights
+Development-stage project. End-to-end safety evaluation and security verification remain in progress.
 
-Reach me at:
-**lemazelalem3@gmail.com**
+## Other projects
 
+- **[Hahushop](https://hahushop.vercel.app)** — Mobile and desktop marketplace with Stripe payments, Supabase authentication, seller dashboards, and order management.
+- **[Aither Baseline](https://github.com/Lemazelalem/aither-baseline)** — Early AI safety evaluation prototype for emotional analysis and risk scoring.
+- Additional applications and automations developed in collaboration with engineers.
 
+## Technical toolkit
 
+**Development:** Next.js · TypeScript · React · Python · FastAPI · Tailwind CSS · GitHub
 
+**Data and infrastructure:** Firebase · Supabase · PostgreSQL · Stripe · Railway · Vercel
+
+**Analytics:** Power BI · Tableau · Excel · ArcGIS
+
+**Development workflow:** Cursor · Claude Code · GitHub Copilot
+
+## Background
+
+- Bachelor's degree in Economics, bringing business and product thinking to technical development.
+- Security risk analysis, human rights research, and safeguarding.
+- Data analysis, dashboards, and geospatial visualization.
+
+## Contact
+
+**Email:** lemazelalem3@gmail.com
